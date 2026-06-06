@@ -4,6 +4,7 @@ A full-featured RESTful API for an English-language quiz and learning platform b
 
 ## Table of Contents
 
+- [Project docmument](https://docs.google.com/document/d/17BViddFyXNShbgxUMID3J0oFR1G6mKFWdqaTSjqJfNs/edit?tab=t.0)
 - [Frontend](#frontend)
 - [Features](#features)
 - [Tech Stack](#tech-stack)
